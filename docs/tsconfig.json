@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+    "module": "ES2022",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "baseUrl": "..",
+    "paths": {
+      "@moondesignsystem/react": [
+        "../packages/src/index.ts",
+        "../packages/dist/index.d.ts"
+      ]
+    },
+    "outDir": "dist",
+    "declaration": true,
+    "sourceMap": true,
+    "composite": true
+  },
+  "include": ["stories", "**/*.json", "**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules", "dist", "storybook-static"]
+}

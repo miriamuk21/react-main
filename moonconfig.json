@@ -1,0 +1,9 @@
+{
+  "projectName": "moon",
+  "coreFileId": "tvIuWlowgVG4gzXjDuVIEw",
+  "componentsProjectId": "408714341",
+  "outputFolder": "docs/.storybook",
+  "target": "tailwindcss",
+  "preflight": false,
+  "themes": {}
+}
