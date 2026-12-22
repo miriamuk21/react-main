@@ -19,6 +19,11 @@
     "changeset": "changeset",
     "version": "changeset version && npm install && npm update && npm run build && npm run moon-ui",
     "release": "changeset publish",
-    "build-dashboard": "npm run build --workspace apps/dashboard"
+    "build-dashboard": "npm run build --workspace apps/dashboard",
+    "figma:parse": "figma connect parse",
+    "figma:publish": "figma connect publish"
+  },
+  "devDependencies": {
+    "@figma/code-connect": "^2.2.0"
   }
 }

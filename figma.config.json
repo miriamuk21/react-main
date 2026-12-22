@@ -1,0 +1,10 @@
+{
+  "codeConnect": {
+    "include": ["packages/figma/**/*.figma.ts"],
+    "label": "React",
+    "language": "tsx",
+    "documentUrlSubstitutions": {
+      "<MOON_FIGMA>": "https://www.figma.com/design/ZMA2tTLy2bAyqB9J0D9Y83/Moon-Design-System-v1--Community-"
+    }
+  }
+}
