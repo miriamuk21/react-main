@@ -1,6 +1,13 @@
 // Example data for the User management dashboard page.
-// Avatar images live in docs/stories/assets/dashboard and are served from
-// Storybook's static dir (see .storybook/main.ts → staticDirs).
+// Avatar images live in docs/stories/assets/dashboard. They are imported as
+// modules so Vite rewrites their URLs for any base path (Storybook, or the
+// standalone app in apps/dashboard published to GitHub Pages).
+
+import amara from "../../assets/dashboard/avatar-amara.jpg";
+import daniel from "../../assets/dashboard/avatar-daniel.jpg";
+import helen from "../../assets/dashboard/avatar-helen.jpg";
+import jordan from "../../assets/dashboard/avatar-jordan.jpg";
+import mei from "../../assets/dashboard/avatar-mei.jpg";
 
 export type Role = "Admin" | "Editor" | "Viewer";
 export type Status = "Active" | "Invited" | "Inactive";
@@ -19,14 +26,14 @@ export const currentUser = {
   name: "Helen Brooks",
   email: "helen@moonhq.io",
   title: "Workspace owner",
-  avatar: "/dashboard/avatar-helen.jpg",
+  avatar: helen,
 };
 
 export const members: Member[] = [
-  { id: "1", name: "Amara Lewis", email: "amara@moonhq.io", role: "Admin", status: "Active", lastActive: "2 min ago", avatar: "/dashboard/avatar-amara.jpg" },
-  { id: "2", name: "Daniel Carter", email: "daniel@moonhq.io", role: "Editor", status: "Active", lastActive: "1 hour ago", avatar: "/dashboard/avatar-daniel.jpg" },
-  { id: "3", name: "Mei Tanaka", email: "mei@moonhq.io", role: "Viewer", status: "Invited", lastActive: "Yesterday", avatar: "/dashboard/avatar-mei.jpg" },
-  { id: "4", name: "Jordan Okafor", email: "jordan@moonhq.io", role: "Editor", status: "Inactive", lastActive: "3 days ago", avatar: "/dashboard/avatar-jordan.jpg" },
+  { id: "1", name: "Amara Lewis", email: "amara@moonhq.io", role: "Admin", status: "Active", lastActive: "2 min ago", avatar: amara },
+  { id: "2", name: "Daniel Carter", email: "daniel@moonhq.io", role: "Editor", status: "Active", lastActive: "1 hour ago", avatar: daniel },
+  { id: "3", name: "Mei Tanaka", email: "mei@moonhq.io", role: "Viewer", status: "Invited", lastActive: "Yesterday", avatar: mei },
+  { id: "4", name: "Jordan Okafor", email: "jordan@moonhq.io", role: "Editor", status: "Inactive", lastActive: "3 days ago", avatar: jordan },
 ];
 
 export const roles: Role[] = ["Admin", "Editor", "Viewer"];

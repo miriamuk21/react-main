@@ -1,0 +1,19 @@
+/* Same fonts and Moon styles as the Storybook preview (docs/.storybook/globals.css). */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+@import "tailwindcss";
+@import "../../../docs/.storybook/moon-core.css";
+@import "../../../docs/.storybook/moon-components.css";
+
+/* Tailwind only scans this folder by default: also scan the shared page and Moon components. */
+@source "../../../docs/stories/pages/dashboard";
+@source "../../../packages/src/components";
+
+* {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+}
